@@ -1,0 +1,13 @@
+.env
+.runtime/
+__pycache__/
+venv/
+data/
+full_bot.zip
+assets_test.png
+config.py
+firebase_key.json
+trc_data.json
+*.pyc
+*.pyo
+*.pyd

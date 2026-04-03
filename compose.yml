@@ -1,0 +1,7 @@
+services:
+  trc-bot:
+    build: .
+    container_name: trc-bot
+    restart: unless-stopped
+    env_file:
+      - .env
